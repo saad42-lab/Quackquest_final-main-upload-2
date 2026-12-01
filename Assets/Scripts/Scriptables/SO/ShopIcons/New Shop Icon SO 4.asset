@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9401a82ed0fdd5544b4980362691862d, type: 3}
+  m_Name: New Shop Icon SO 4
+  m_EditorClassIdentifier: 
+  Icon: {fileID: -377345728, guid: 0d355838b1bdc1649927b9845acd5ebd, type: 3}
+  Category: 4

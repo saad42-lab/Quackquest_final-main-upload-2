@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 165693d4b31af8c498c9c38aed9f97e1, type: 3}
+  m_Name: Head_3
+  m_EditorClassIdentifier: 
+  WearType: 0
+  ProductID: 9
+  ProductSprite: {fileID: 21300000, guid: a5baa0efeb5019c4fb8d6cb5c19a26a4, type: 3}
+  ProductName: 9
+  Icon3D: {fileID: 790350782129831386, guid: 1ddefb7903a8ee74292bc7986c966e48, type: 3}

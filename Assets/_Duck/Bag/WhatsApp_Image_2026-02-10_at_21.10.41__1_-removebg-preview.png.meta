@@ -1,0 +1,2146 @@
+fileFormatVersion: 2
+guid: c0fee929ffc05423ba2ec791f6db0383
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.50220394, y: 0.51651335}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 108, y: 108, z: 119, w: 69}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 444
+        width: 6
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bffe6b2d00354b139138eb06c199e6d
+      internalID: 107057774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 398
+        width: 52
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 773b797995ad146c38b555f163c7d291
+      internalID: -251652957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 462
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73961b0c2b75147518be908c273a5567
+      internalID: -165458650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 468
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79401ae96d0d54c038ae8bd17b02cc1d
+      internalID: -1427278171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 448
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6dc06c1ee67442b1906a28e64e3630d
+      internalID: -1888301841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 456
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb47b87f2e804033a4989510ae11819
+      internalID: 569236236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 414
+        width: 12
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93da0c9d0916d40cc90e66a468aa3f19
+      internalID: -1863720305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 456
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c1db41deb6c3486c82a813b234956eb
+      internalID: -1387872979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 438
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77d070a126fd64200b0b7042b7222690
+      internalID: 2126656602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 444
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8015c546537654c338a38668deeb495e
+      internalID: -2018078049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 436
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc72da9faa5a44b49b4cecf2e0d4dd8
+      internalID: -1898693553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 438
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a454d401c5ee24a51aba51e3501052aa
+      internalID: 1420329726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 408
+        width: 47
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82b7fe106d741448cb4f4137376b1680
+      internalID: 1406345153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 444
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55a752dd5221b43a4835f959ac9aea2d
+      internalID: 760275114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 420
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dbcab3d8e23545adae72426b08983f7
+      internalID: 150510290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 426
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97c64f4bdf3e14fa59c47ab047799cd7
+      internalID: 1515976957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 414
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cca981b815b7c4bb7bab579dc065831b
+      internalID: -1160315382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 408
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bc9ace78357b484b99c98b184c3174e
+      internalID: -363620075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 402
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf9c1041251a4f8698fb5e6d237b974
+      internalID: -1836445638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 396
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43d6c45b92c7d4a9eaa339fe24a370ce
+      internalID: 2042211737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 87
+        width: 408
+        height: 383
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b7fa096c0e8f4fc184ff912e5f28ac9
+      internalID: 821286481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 390
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59efe285195ed41a385eadbce326671b
+      internalID: 722325913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 354
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d58cc511f05343138fdd88f20aefc92
+      internalID: 1672517817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 372
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4384c10854e04c1f99d5328d64d81af
+      internalID: 665091437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 378
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd4251349b3684261968ac7c720fec30
+      internalID: -340948998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 378
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4706fbbe6ac744ee7b300a9b5486c83c
+      internalID: -1786799668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 360
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cabaca3446a5843eb8b3e59351cfa469
+      internalID: 1273836610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 336
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20c9f8cb62736468f8ae18d69cd73df8
+      internalID: 1689486318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 336
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f0cba15da674c2ab5508f6796a2394
+      internalID: -1086250357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 360
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb2edc53cf8ef4697ae317395e808c07
+      internalID: -643782171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 360
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6d43da662d4e41ddad0dcc32068d894
+      internalID: 444921726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 324
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32aae62ae671a4da8ac79b914dcec163
+      internalID: -168990643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 342
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb649de70bb5640aba0f92425955edac
+      internalID: 644763758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 324
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 745ce4dbb6e534258923ac15fc45ece2
+      internalID: -379575609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 318
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9917ac290ec54bea979a2b95eaa4c28
+      internalID: 1608017504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 311
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a50e62bcb1766440198d8db5bce1888c
+      internalID: -121931937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 260
+        width: 13
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dbb9a2a54a814c64b801990d9ee3395
+      internalID: -793115783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 300
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c578bdd39ed1741c8a6a965e6969993d
+      internalID: 1170623875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 229
+        width: 41
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e908bf5a0ac46998365d9c8a73117f
+      internalID: -155399770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 264
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c084fac86e08471aa342296c6267fec
+      internalID: 1615221464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 240
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6a5265a6e3c2471781e481ff29305d4
+      internalID: 1687304677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 218
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ecbc36274b7247a78f475c12cd88f19
+      internalID: 269787851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 192
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57739d60cc75f4d25adddde7f5ccba16
+      internalID: -1913143085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 198
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2218a97c5a381448c9c1577905f21c10
+      internalID: -1715022701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 99
+        width: 36
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3ec09e5a14914f2eb2fefae90b7dbbf
+      internalID: 218245146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 180
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f639c46ad814c415bbbb959451b4ed8f
+      internalID: -137757156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 180
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c536fe3c65acc4867a908c38e7da6fd3
+      internalID: -598352145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49e066bf19cef4aa7a8e601825b63ee0
+      internalID: 710300140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af8c36f56d17c4ed09384d983378c52f
+      internalID: 1336714631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad701c9fd2c4543d6bc53b436cff0d31
+      internalID: -577794553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fab0daa204cb47dba7d2716abe811be
+      internalID: 1018360863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c0b438b78e4d47868bd0305828b3d07
+      internalID: -1798506240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 150
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22b5e843dcd71410690ccc1af89730fa
+      internalID: 2090261366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_53
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4509703808d874755958c91e9dd99fe3
+      internalID: -374215500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_54
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 144
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 796963cc936194b46b3f08bc865ba7c0
+      internalID: 112168388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_55
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 119
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31f116167db6401ebdf8fb5ca84dc2c
+      internalID: -1454675425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_56
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 114
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b15a355554b74e31a1ac0860954d5a1
+      internalID: -998275976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_57
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 108
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c54f95be20634dff9c6a686cb5bbbd3
+      internalID: -741144034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_58
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 84
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ca4e028f226c4d4b83d50861b71c4b8
+      internalID: 1465231521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_59
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 72
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8e1a2c9dbd884ce3903357473df5207
+      internalID: 1479421382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_60
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb2204ff852444f86950fd3730ed5a1a
+      internalID: 1575593382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_61
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 21
+        width: 14
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c66a02a618dd34d53bf86567ff062260
+      internalID: 1410301213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_62
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 84
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31cd91e9273b542fe95113dcbb651e3f
+      internalID: 1671895528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_63
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 84
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc467adcc7d8248c4880257017ece94a
+      internalID: -624898298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_64
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 82
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f20cc993965474a2784a7c7a8ee3e13f
+      internalID: 444928937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_65
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 72
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a695601cbb70d4555b420954718c9533
+      internalID: 1638575207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_66
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 72
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b19a58f11f31e4505a9b86096a16d3b5
+      internalID: 1568926833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_67
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 72
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cb779482fe6a48ffbc333553c4c3072
+      internalID: 215979159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_68
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 46
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed505b5fc583046fb86376bffb648643
+      internalID: -950234822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_69
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a036b10814a3449a1940a02b5dba65d2
+      internalID: -734185301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_70
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 60
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cae53037432f497e81e571fac9e4d53
+      internalID: 1851010902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_71
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 51
+        width: 46
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7902973710cd40c59eaef3897d8f6aa
+      internalID: 922737278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_72
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 54
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9faddf6ac33894f96a6316ed3e391f80
+      internalID: -1556723868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_73
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 60
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 592dcb980f4244f91b0ea17ff62a6762
+      internalID: -1696811581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_74
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 36
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76282fdbabe0942609b451fb8316265a
+      internalID: 1292396225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_75
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a61028ed6de41638c5080f2368820d
+      internalID: -1305019300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_76
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e265d0332595543e89cae95814f6ea20
+      internalID: 1948065789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_77
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 48
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cbbd55368f86456b9eb49cc61dfcb6c
+      internalID: -588495896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_78
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 24
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96e1266c5a0c441b1b18f66cb11ba6cc
+      internalID: -345320298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_79
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e3e5067a95ab4df0a13f837ec1fabfd
+      internalID: -230289628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_80
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 2
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 909ea69513cf64a6fa73b4b1cca851c3
+      internalID: -187552301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_81
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f71753b4b6124ec68007da94e6d9e95
+      internalID: 1144713722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_82
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c69fa7388d2427f9d82a0f5eba7844
+      internalID: -1958921544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_83
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea1fd6a634e9a446087fc242f0ebf70f
+      internalID: 1668395730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_84
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 0
+        width: 87
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60ba0922d27864044ac4b38445a39248
+      internalID: -1947235309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_85
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 6
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f03b5a79115514e48b8a130af5516e5c
+      internalID: -646572747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_86
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 6
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be644046731334e60a56f8b616576993
+      internalID: 1540795801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_0: 107057774
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_1: -251652957
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_10: -1898693553
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_11: 1420329726
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_12: 1406345153
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_13: 760275114
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_14: 150510290
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_15: 1515976957
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_16: -1160315382
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_17: -363620075
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_18: -1836445638
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_19: 2042211737
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_2: -165458650
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_20: 821286481
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_21: 722325913
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_22: 1672517817
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_23: 665091437
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_24: -340948998
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_25: -1786799668
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_26: 1273836610
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_27: 1689486318
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_28: -1086250357
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_29: -643782171
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_3: -1427278171
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_30: 444921726
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_31: -168990643
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_32: 644763758
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_33: -379575609
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_34: 1608017504
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_35: -121931937
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_36: -793115783
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_37: 1170623875
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_38: -155399770
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_39: 1615221464
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_4: -1888301841
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_40: 1687304677
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_41: 269787851
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_42: -1913143085
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_43: -1715022701
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_44: 218245146
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_45: -137757156
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_46: -598352145
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_47: 710300140
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_48: 1336714631
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_49: -577794553
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_5: 569236236
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_50: 1018360863
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_51: -1798506240
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_52: 2090261366
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_53: -374215500
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_54: 112168388
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_55: -1454675425
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_56: -998275976
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_57: -741144034
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_58: 1465231521
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_59: 1479421382
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_6: -1863720305
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_60: 1575593382
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_61: 1410301213
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_62: 1671895528
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_63: -624898298
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_64: 444928937
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_65: 1638575207
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_66: 1568926833
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_67: 215979159
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_68: -950234822
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_69: -734185301
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_7: -1387872979
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_70: 1851010902
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_71: 922737278
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_72: -1556723868
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_73: -1696811581
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_74: 1292396225
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_75: -1305019300
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_76: 1948065789
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_77: -588495896
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_78: -345320298
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_79: -230289628
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_8: 2126656602
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_80: -187552301
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_81: 1144713722
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_82: -1958921544
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_83: 1668395730
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_84: -1947235309
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_85: -646572747
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_86: 1540795801
+      WhatsApp_Image_2026-02-10_at_21.10.41__1_-removebg-preview_9: -2018078049
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

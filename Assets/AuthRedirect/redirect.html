@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Auth Redirect</title></head>
+<body>
+  <script>
+    // If we have a fragment (#access_token=...) → rewrite to query (?access_token=...)
+    if (window.location.hash.length > 1) {
+      const query = window.location.hash.substring(1);
+      const newUrl = window.location.origin + window.location.pathname + "?" + query;
+      window.location.replace(newUrl);
+    } else {
+      document.write("<h2>You can close this window and return to Unity.</h2>");
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1fc79cd668680d64ba5c3de234c0ef40, type: 3}
+  m_Name: WearableCollection
+  m_EditorClassIdentifier: 
+  _duckWears:
+  - {fileID: 11400000, guid: 43a144467b28e3d429e9072fce31f5c3, type: 2}
+  - {fileID: 11400000, guid: 40dee1753f0c2fe4d93bd925af8793b1, type: 2}
+  - {fileID: 11400000, guid: 38a471c614b01a3499aa4cc071d1542d, type: 2}
+  - {fileID: 11400000, guid: 1d0bf0ef062f7aa45b4c36e3d5dc4ba8, type: 2}
+  - {fileID: 11400000, guid: 3ee0bffe763d44446bf8875337dae1de, type: 2}
+  - {fileID: 11400000, guid: 576a3d5b9aad321428a6dcd103dc8c3b, type: 2}
+  - {fileID: 11400000, guid: 0612039f21fd3b84baa32e71aabcf5cd, type: 2}
+  - {fileID: 11400000, guid: 04fe4840860025a498ba9c538c5a3d59, type: 2}
+  - {fileID: 11400000, guid: 436fdc4a9bfd32047a9b8e1c652d5832, type: 2}
+  _searchID: 3
+  _searchedDuckWear: {fileID: 11400000, guid: 1d0bf0ef062f7aa45b4c36e3d5dc4ba8, type: 2}

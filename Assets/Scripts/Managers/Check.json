@@ -1,0 +1,94 @@
+{
+    "items": [
+        {
+            "TreasureID": "Second Treasure370ce0c2-f9ba-4ffe-a0de-c51f8cfab507",
+            "BusinessUUID": "816eefea-9369-4e17-b2a2-74b14cb2ca0c",
+            "TreasureName": "Second Treasure",
+            "TreasureDescription": "blah blah blah",
+            "TreasureImageIndex": "Second Treasure370ce0c2-f9ba-4ffe-a0de-c51f8cfab507",
+            "TreasureFrequency": 1.0,
+            "TreasureDiscount": 13.0,
+            "IsLocked": true,
+            "LockedDateAndTime": "2026-04-28T00:43:40.8840313Z",
+            "Address": "79 Bridge Street, St. Augustine, Florida 32084, United States",
+            "Longitude": -81.31415765400544,
+            "Latitude": 29.88902316432415,
+            "userInfo": {
+                "UUID": "c3c342ab-ff22-425e-9f14-31d34d66cd04",
+                "claimType": 1
+            }
+        },
+        {
+            "TreasureID": "Fourth Treasurea27de5c3-0323-48bb-a5f5-c5ead6cb0678",
+            "BusinessUUID": "816eefea-9369-4e17-b2a2-74b14cb2ca0c",
+            "TreasureName": "Fourth Treasure",
+            "TreasureDescription": "Treasure owned by Ashhal Idrees",
+            "TreasureImageIndex": "Fourth Treasurea27de5c3-0323-48bb-a5f5-c5ead6cb0678",
+            "TreasureFrequency": 1.0,
+            "TreasureDiscount": 80.0,
+            "IsLocked": true,
+            "LockedDateAndTime": "2026-04-29T13:34:50.2060196Z",
+            "Address": "69 Dumas Street, St. Augustine, Florida 32084, United States",
+            "Longitude": -81.31454838512978,
+            "Latitude": 29.88786116355851,
+            "userInfo": {
+                "UUID": "c3c342ab-ff22-425e-9f14-31d34d66cd04",
+                "claimType": 1
+            }
+        },
+        {
+            "TreasureID": "First Treasurecb81c61c-fb74-4e93-82a2-f211efd9bbb8",
+            "BusinessUUID": "816eefea-9369-4e17-b2a2-74b14cb2ca0c",
+            "TreasureName": "First Treasure",
+            "TreasureDescription": "Testing treasure for a business owner",
+            "TreasureImageIndex": "First Treasurecb81c61c-fb74-4e93-82a2-f211efd9bbb8",
+            "TreasureFrequency": 2.0,
+            "TreasureDiscount": 27.0,
+            "IsLocked": true,
+            "LockedDateAndTime": "2026-04-29T11:59:01.4935083Z",
+            "Address": "34 Martin Luther King Jr Avenue, St. Augustine, Florida 32084, United States",
+            "Longitude": -81.31600366637608,
+            "Latitude": 29.88957446241486,
+            "userInfo": {
+                "UUID": "c3c342ab-ff22-425e-9f14-31d34d66cd04",
+                "claimType": 1
+            }
+        },
+        {
+            "TreasureID": "Fifth Treasuree8669c25-1f0c-4a00-bbfd-86c36eff3822",
+            "BusinessUUID": "816eefea-9369-4e17-b2a2-74b14cb2ca0c",
+            "TreasureName": "Fifth Treasure",
+            "TreasureDescription": "This is the fifth treasure by Ash",
+            "TreasureImageIndex": "Fifth Treasuree8669c25-1f0c-4a00-bbfd-86c36eff3822",
+            "TreasureFrequency": 1.0,
+            "TreasureDiscount": 45.0,
+            "IsLocked": true,
+            "LockedDateAndTime": "2026-04-29T13:57:43.0682586Z",
+            "Address": "72 Sanford Street, St. Augustine, Florida 32084, United States",
+            "Longitude": -81.31631714120889,
+            "Latitude": 29.88688410539923,
+            "userInfo": {
+                "UUID": "c3c342ab-ff22-425e-9f14-31d34d66cd04",
+                "claimType": 1
+            }
+        },
+        {
+            "TreasureID": "Third Treasure4f101a30-d4f3-4ec6-b18f-dd656215c7ea",
+            "BusinessUUID": "816eefea-9369-4e17-b2a2-74b14cb2ca0c",
+            "TreasureName": "Third Treasure",
+            "TreasureDescription": "Testing while recording....",
+            "TreasureImageIndex": "Third Treasure4f101a30-d4f3-4ec6-b18f-dd656215c7ea",
+            "TreasureFrequency": 1.0,
+            "TreasureDiscount": 50.0,
+            "IsLocked": true,
+            "LockedDateAndTime": "2026-04-29T14:10:53.8750303Z",
+            "Address": "107 King Street, St. Augustine, Florida 32084, United States",
+            "Longitude": -81.31680875609114,
+            "Latitude": 29.891470314358505,
+            "userInfo": {
+                "UUID": "5cdabf8a-7fd2-4045-a959-b29d7f053813",
+                "claimType": 0
+            }
+        }
+    ]
+}

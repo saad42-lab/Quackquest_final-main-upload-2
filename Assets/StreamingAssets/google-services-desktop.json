@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "603008067670",
+    "project_id": "shadow-climber",
+    "storage_bucket": "shadow-climber.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603008067670:android:a349a1fdb0146d3f4ff3f7",
+        "android_client_info": {
+          "package_name": "com.android.shadowClimber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa-QHWV-bQN4LJlXLqBC3XrLgmK5SyA_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
